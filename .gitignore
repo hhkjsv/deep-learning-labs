@@ -1,0 +1,26 @@
+# 运行输出与缓存
+outputs/
+logs/
+results/
+__pycache__/
+*.pyc
+
+# 数据与权重
+data/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# 虚拟环境
+venv/
+.venv/
+env/
